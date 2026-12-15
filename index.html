@@ -451,7 +451,7 @@ body.lock{overflow:hidden}
 <style id="fixv4">
 #liveO,.bw-v .tap,.bw-bar a,.cs-hero figcaption{display:none!important}
 #csLive,#csLive+a,.cs-top .live,.cs-top a[target=_blank]{display:none!important}
-@media (max-width:700px){.bw{width:min(100%,calc(78vh*390/844));margin-left:auto;margin-right:auto}.bw-v{height:auto!important;max-height:none!important;aspect-ratio:390/844!important}}
+@media (max-width:700px){.cs-hero{padding:0 8px!important}.bw{width:100%;border-radius:14px}.bw-bar{height:30px}.bw-v{aspect-ratio:auto!important;max-height:none!important;height:calc(100svh - 150px)!important;min-height:520px}}
 </style></head>
 <body>
 <div class="pre" id="pre"><div class="pre-c"><div class="pre-w"><span style="animation-delay:0.00s">A</span><span style="animation-delay:0.12s">N</span><span style="animation-delay:0.24s">B</span><span style="animation-delay:0.36s">L</span><span style="animation-delay:0.48s">A</span><span style="animation-delay:0.60s">N</span><span style="animation-delay:0.72s">K</span></div><div class="pre-b"><i id="preB"></i></div><div class="pre-s">Web studio</div></div></div>
@@ -725,7 +725,7 @@ function renderCase(i){var c=CASES[i],nx=CASES[(i+1)%CASES.length];
  csBody.querySelector('[data-next]').onclick=function(){go(nx.k)};
  csBody.querySelector('[data-close-talk]').onclick=function(e){e.preventDefault();closeCase(true);setTimeout(function(){d.getElementById('contact').scrollIntoView({behavior:'smooth'})},500)};
 }
-function fitFrame(){var v=d.getElementById('bwV'),f=d.getElementById('bwF');if(!v||!f)return;var w=v.clientWidth,h=v.clientHeight,m=mob(),base=m?390:1440,k=w/base;f.style.width=base+'px';f.style.height=(m?844:h/k)+'px';f.style.transform='scale('+k+')'}
+function fitFrame(){var v=d.getElementById('bwV'),f=d.getElementById('bwF');if(!v||!f)return;var w=v.clientWidth,h=v.clientHeight,m=mob(),base=m?w:1440,k=w/base;f.style.width=base+'px';f.style.height=(h/k)+'px';f.style.transform='scale('+k+')'}
 addEventListener('resize',fitFrame);
 function go(k){var i=findCase(k);if(i<0)return;if(!cs.classList.contains('open'))lastY=scrollY;renderCase(i);cs.classList.add('open');d.body.classList.add('lock','case-open');if(location.hash!=='#case-'+k)(function(a,b,u){try{history.pushState(a,b,u)}catch(e){}})(null,'','#case-'+k)}
 function closeCase(noBack){if(!cs.classList.contains('open'))return;cs.classList.remove('open');d.body.classList.remove('lock','case-open');
