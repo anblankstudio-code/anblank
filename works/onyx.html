@@ -103,7 +103,7 @@ a{color:inherit;text-decoration:none}
 .shop{padding-top:40px}
 .pager{display:flex;justify-content:center;gap:24px;align-items:center;margin-top:44px}
 .pager button{width:54px;height:54px;display:grid;place-items:center;border-radius:50%;transition:background .2s,opacity .2s}
-.pager button.ring{border:2px solid var(--ink)}
+
 .pager button:hover:not(:disabled){background:#f1f1f1}
 .pager button:disabled{opacity:.3;cursor:default}
 .pager svg{width:30px;height:14px}
@@ -170,6 +170,12 @@ a{color:inherit;text-decoration:none}
   .pd .l,.pd .r{justify-self:stretch;max-width:none}
   .sizes button{flex:1}
   .mail{margin-top:80px}
+  .cards:not(#grid){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(-1*var(--pad));padding:0 var(--pad) 4px;scroll-padding:0 var(--pad);scrollbar-width:none}
+  .cards:not(#grid)::-webkit-scrollbar{display:none}
+  .cards:not(#grid) .card{flex:0 0 64%;scroll-snap-align:start}
+  .pager{margin-top:14px;gap:16px}.pager button{width:44px;height:40px}
+  .pd .pager{margin-top:8px}
+  .rel{margin-top:56px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
 </style>

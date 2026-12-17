@@ -215,6 +215,9 @@ s.old{color:#444;margin-left:10px}
   .ft .cols{grid-template-columns:1fr 1fr;width:calc(100% - 48px)}
   .ft .bot{width:calc(100% - 48px)}
   .search{padding:18px}
+  .rel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;width:100%;padding:10px 24px 90px;scroll-padding:0 24px;scrollbar-width:none}
+  .rel::-webkit-scrollbar{display:none}
+  .rel .gc{flex:0 0 62%;scroll-snap-align:start}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
 </style>

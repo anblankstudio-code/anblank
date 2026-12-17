@@ -218,7 +218,10 @@ a{color:inherit;text-decoration:none}
   .pill{height:58px;padding:0 40px;font-size:15px;width:100%}
   .hero .foot .pill{width:100%}
   .cards,.cards.five{grid-template-columns:1fr 1fr;gap:16px}
-  .cards .card:nth-child(n+3){display:none}
+  .cards,.cards.five{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:6px 24px 10px;scroll-padding:0 24px;scrollbar-width:none}
+  .cards::-webkit-scrollbar{display:none}
+  .cards .card,.cards.five .card{display:flex!important;flex:0 0 70%;scroll-snap-align:start}
+  .card:hover{transform:none}
   .arr{padding:50px 0 70px}
   .see{font-size:15px;gap:10px}.see svg{width:36px}
   .com{padding:70px 0 50px}
@@ -229,7 +232,7 @@ a{color:inherit;text-decoration:none}
   .pd{grid-template-columns:1fr;gap:28px;padding-top:20px}
   .pd .gal{order:1}.pd .buy{order:2}.pd .info{order:3}
 }
-@media (max-width:460px){.cards,.cards.five{grid-template-columns:1fr}.cards .card:nth-child(n+2){display:flex}.cards .card:nth-child(n+4){display:none}}
+
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
 </style>
 </head>
